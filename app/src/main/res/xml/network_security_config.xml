@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Allow your LAN IP -->
+        <domain includeSubdomains="true">192.168.1.15</domain>
+
+        <!-- Optional: also allow your public IP -->
+        <!-- <domain includeSubdomains="true">YOUR_PUBLIC_IP</domain> -->
+    </domain-config>
+</network-security-config>
